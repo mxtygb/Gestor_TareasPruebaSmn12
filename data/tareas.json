@@ -1,0 +1,25 @@
+{
+  "nextId": 6,
+  "tareas": [
+    {
+      "id": 1,
+      "descripcion": "aprender node.js",
+      "completada": false
+    },
+    {
+      "id": 2,
+      "descripcion": "crear frontend profesional",
+      "completada": true
+    },
+    {
+      "id": 4,
+      "descripcion": "tareasnvas",
+      "completada": false
+    },
+    {
+      "id": 5,
+      "descripcion": "maty",
+      "completada": false
+    }
+  ]
+}

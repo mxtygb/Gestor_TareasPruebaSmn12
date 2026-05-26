@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2>📋 TaskFlow</h2>
+
+            <div class="menu">
+                <button class="active">Mis tareas</button>
+                <button>Completadas</button>
+                <button>Pendientes</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Gestor de Tareas</h1>
+                    <p>Organiza tu trabajo de manera profesional</p>
+                </div>
+
+                <div class="stats">
+                    <div class="card">
+                        <span id="totalTareas">0</span>
+                        <small>Tareas</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="task-form">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Escribe una nueva tarea..."
+                    maxlength="100"
+                >
+
+                <button id="addTaskBtn">
+                    ➕ Agregar
+                </button>
+            </section>
+
+            <div id="error" class="error"></div>
+
+            <section>
+                <ul id="taskList" class="task-list">
+                </ul>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
